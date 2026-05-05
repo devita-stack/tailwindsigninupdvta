@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="h-screen w-full bg-cover bg-center flex items-center justify-center"
+      style="background-image: url('./download%20(8).jpg');">
+
+  <!-- Card -->
+  <div class="relative w-[420px] rounded-2xl bg-blue-900/40 backdrop-blur-sd shadow-2xl border border-black/30 p-6">
+
+    <!-- Title -->
+    <h2 class="text-center font-bold text-black text-lg mb-4">
+      Sudah Punya Akun?
+    </h2>
+
+    <!-- Username -->
+    <input 
+      type="text" 
+      placeholder="Username"
+      class="w-full mb-3 px-4 py-2 rounded-full bg-white/80 text-sm outline-none"
+    >
+
+    <!-- Password -->
+    <input 
+      type="password" 
+      placeholder="Password"
+      class="w-full mb-4 px-4 py-2 rounded-full bg-white/80 text-sm outline-none"
+    >
+
+    <!-- Login Button -->
+    <button class="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 rounded-full mb-3 shadow-md">
+      Login
+    </button>
+
+    <!-- Divider -->
+    <div class="flex items-center gap-2 mb-3">
+      <div class="flex-1 h-[1px] bg-black/30"></div>
+      <span class="text-xs text-black">Or</span>
+      <div class="flex-1 h-[1px] bg-black/30"></div>
+    </div>
+
+    <!-- Google Button -->
+    <button class="w-full flex items-center justify-center gap-2 bg-white py-2 rounded-full shadow">
+      <img src="https://www.svgrepo.com/show/475656/google-color.svg" class="w-5 h-5">
+      <span class="text-sm font-medium">Google</span>
+    </button>
+
+    <!-- Login -->
+        <p class="text-xs text-center mt-3">
+          Belum Punya Akun?
+          <a href="/sign up/index.html" class="text-blue-600 hover:underline"
+            >Sign Up</a
+          >
+        </p>
+  </div>
+
+</body>
+</html>
